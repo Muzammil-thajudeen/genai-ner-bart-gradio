@@ -1,6 +1,6 @@
 # Development of a Named Entity Recognition (NER) Prototype Using a Pretrained BERT Model and Gradio Framework
-Name: Mohamed Muzammil T
-Reg No:212225100027
+## Name: Mohamed Muzammil T
+## Reg No:212225100027
 
 ### AIM:
 
